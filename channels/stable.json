@@ -1,8 +1,8 @@
 {
   "$schema": "https://raw.githubusercontent.com/BX-Team/Riven/master/schema/v1/channel.json",
   "format": 1,
-  "version": "0.1.25",
-  "manifest": "../releases/0.1.25.json",
-  "sha512": "656d8a96785b47c1053ff08c04691a1fd4b890da78bac8379e20e44c444894f0f759d2fa2fe754f4ad1b788b23e3a6672830dfdfa827b2766b5ec9810d2bb9ec",
+  "version": "0.1.26",
+  "manifest": "../releases/0.1.26.json",
+  "sha512": "1a44e25eb3f54d5c27bd8fd3c7f2aaf25adab8ea4fae4d18a7a188bfd8bf2d6dd7b1fc58e120db644754e6bc2257690de36cfe81ae73e8543a19240406b99046",
   "key": "ed25519:GtgMo6ySAJHuzYOvo2gaNl8ksxXYKMavkgegzw1h1bg"
 }
