@@ -1,5 +1,16 @@
 # История изменений Blank
 
+## 0.1.26
+
+### Русский
+
+- Обновлён Arcforge с 2.9.0 до 2.10.0 для Minecraft 26.3.
+
+### English
+
+- Updated Arcforge from 2.9.0 to 2.10.0 for Minecraft 26.3.
+
+
 ## 0.1.25
 
 ### Русский
