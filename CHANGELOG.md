@@ -1,5 +1,32 @@
 # История изменений Blank
 
+## 0.1.27
+
+### Русский
+
+Обновлены моды.
+
+- Additional Enchanted Miner 26.30.166 → 26.30.175
+- Arcforge 2.10.0 → 2.11.0
+- JEI 31.23.0.130 → 31.24.0.132
+- Occultism 1.270.3 → 1.270.4
+- Sophisticated Core 1.5.43.2503 → 1.5.44.2512
+- Sophisticated Storage 1.5.135.2247 → 1.5.137.2257
+- Torchmaster: Reforged 0.1.1 → 0.1.2
+
+### English
+
+Updated mods.
+
+- Additional Enchanted Miner 26.30.166 → 26.30.175
+- Arcforge 2.10.0 → 2.11.0
+- JEI 31.23.0.130 → 31.24.0.132
+- Occultism 1.270.3 → 1.270.4
+- Sophisticated Core 1.5.43.2503 → 1.5.44.2512
+- Sophisticated Storage 1.5.135.2247 → 1.5.137.2257
+- Torchmaster: Reforged 0.1.1 → 0.1.2
+
+
 ## 0.1.26
 
 ### Русский
