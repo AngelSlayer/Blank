@@ -1,5 +1,20 @@
 # История изменений Blank
 
+## 0.1.28
+
+### Русский
+
+- Добавлены BetterEnd и BetterNether, а также BCLib, WorldWeaver и WunderLib.
+- Обновлены Additional Enchanted Miner, Balm, Better Statistics Screen, Cooking for Blockheads, Inventory Essentials, Modonomicon, Occultism, TCDCommons API и Waystones.
+- Файл Torchmaster: Reforged 0.1.2 синхронизирован с CurseForge.
+
+### English
+
+- Added BetterEnd and BetterNether, along with BCLib, WorldWeaver, and WunderLib.
+- Updated Additional Enchanted Miner, Balm, Better Statistics Screen, Cooking for Blockheads, Inventory Essentials, Modonomicon, Occultism, TCDCommons API, and Waystones.
+- Synced the Torchmaster: Reforged 0.1.2 file with CurseForge.
+
+
 ## 0.1.27
 
 ### Русский
